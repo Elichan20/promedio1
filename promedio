@@ -1,0 +1,4 @@
+git init
+git add PromedioAlumno.java
+git commit -m "Código inicial del programa PromedioAlumno"
+git remote add origin https://github.com/Elichan20/PromedioAlumno.git
